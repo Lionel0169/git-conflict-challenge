@@ -1,1 +1,1 @@
-# git-conflict-challenge
+# modification 1ère ligne (consigne)
